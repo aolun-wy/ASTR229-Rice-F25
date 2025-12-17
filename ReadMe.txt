@@ -1,0 +1,1 @@
+These are my updated notes for ASTR 229: Astronomy Lab Part 1.
